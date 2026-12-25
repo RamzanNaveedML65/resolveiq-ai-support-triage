@@ -99,6 +99,6 @@ English banking queries only, one intent per message, rule-based urgency that ha
 [BANKING77](https://github.com/PolyAI-LDN/task-specific-datasets) by PolyAI, CC BY 4.0. Casanueva et al. (2020), *Efficient Intent Detection with Dual Sentence Encoders*.
 
 ## 👤 Author
-**Ramzan Naveed**, AI/ML Engineer · NLP course project (AI324)
+**Ramzan Naveed**, AI/ML Engineer ·
 
 ⭐ If this helped you, consider starring the repo.
